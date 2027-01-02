@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:48:09.152Z",
+  "updated": "2027-01-02T01:49:41.938Z",
   "feeds": {
     "recommend": [
       "sqte00614",
@@ -57,10 +57,10 @@
       "sqte00691",
       "roe00471",
       "waaa00617",
-      "sqde00004",
-      "waaa00598",
       "miab00567",
       "mida00109",
+      "sqde00004",
+      "waaa00598",
       "ofje00426",
       "sqte00693",
       "mism00417",
@@ -77,14 +77,16 @@
       "mida00452",
       "jur00227",
       "lulu00363",
+      "cjod00448",
       "jums00023",
       "snos00422",
       "waaa00656",
       "waaa00650",
       "1fns00149",
       "cawd00935",
+      "lulu00405",
       "ofje00501",
-      "cjod00448",
+      "agav00122",
       "mimk00175",
       "mkmp00565",
       "sqsg00007",
@@ -92,11 +94,10 @@
       "1bkynb00050",
       "mkmp00736",
       "1svvrt00075",
-      "real00963",
-      "ipzz00761",
-      "h_113izm00032"
+      "real00963"
     ],
     "new": [
+      "h_1832msoc00114",
       "1dldss00670",
       "1dldss00623",
       "1dldss00622",
@@ -150,105 +151,569 @@
       "okzu00073",
       "okzu00072",
       "okzu00069",
-      "nsfs00547",
-      "nsfs00544"
+      "nsfs00547"
     ],
     "popular": [
       "mida00574",
-      "ebwh00365",
-      "snos00489",
-      "huntc00592",
-      "sone00614",
-      "snos00149",
-      "dss00247",
       "soavbe00002",
       "snos00152",
-      "idpc00001",
-      "nsfs00509",
-      "gqhb00024",
+      "sone00614",
+      "ebwh00365",
       "1sgki00106",
-      "mfyd00215",
-      "scdc00011",
-      "nekk00009",
-      "sone00846",
-      "cosx00092",
-      "pppe00449",
-      "snos00430",
-      "blor00289",
-      "hikr00256",
-      "1sdmm00187",
-      "hmn00904",
-      "pred00812",
-      "jur00845",
-      "h_1721fkaw00004",
-      "bony00191",
-      "1svmgm00047",
-      "1nhdtc00125",
-      "1drpt00107",
       "mizd00405",
-      "bony00166",
-      "mvsd00710",
-      "h_021nps00472",
-      "mida00703",
-      "hoiz00178",
-      "fjin00136",
-      "rlmp00001",
-      "snos00401",
-      "mida00746",
-      "sone00162",
-      "dass00952",
+      "snos00489",
+      "snos00149",
+      "sone00846",
+      "h_1721fkaw00004",
       "mizd00464",
-      "1start00375",
-      "sone00855",
-      "baze00034",
-      "gkok00004",
-      "ipzz00555",
-      "dvaj00735",
-      "knks00001",
-      "jums00130",
-      "uzu00038",
-      "cawb00040",
-      "mizd00450",
-      "deab00007",
-      "ebwh00332",
-      "mida00886",
-      "1start00616",
+      "huntc00592",
+      "hoiz00178",
+      "h_021nps00472",
+      "idpc00001",
+      "royd00318",
+      "dss00247",
+      "pppe00449",
       "sqte00677",
-      "ktb00124",
-      "cjod00540",
+      "blor00289",
+      "ebwh00332",
+      "1start00616",
+      "mizd00450",
+      "1sdmm00187",
+      "pred00812",
       "mida00139",
+      "1nhdtc00125",
+      "jums00130",
       "waaa00517",
-      "1svfla00012",
-      "mimk00231",
-      "hsoda00036",
-      "ipzz00936",
-      "snos00345",
-      "same00250",
-      "cawd00989",
-      "mida00143",
-      "midv00770",
-      "dass00431",
-      "mikr00039",
-      "sora00644",
-      "1start00572",
-      "cawb00091",
-      "h_1386dinm00821",
-      "ipzz00788",
-      "cawb00092",
-      "sone00733",
-      "lulu00426",
-      "mism00464",
-      "1start00559",
-      "sone00961",
-      "venx00340",
+      "mida00746",
+      "nsfs00509",
+      "rlmp00001",
+      "sone00855",
+      "mvsd00710",
       "1senn00070",
-      "hows00011",
-      "avsa00452",
+      "mida00703",
+      "ipzz00555",
+      "mida00143",
+      "hmn00904",
+      "venx00340",
+      "gkok00004",
+      "nekk00009",
+      "dvaj00735",
+      "1start00375",
+      "1start00559",
+      "sone00733",
       "suji00314",
-      "mimk00154"
+      "mfyd00215",
+      "sone00708",
+      "hikr00256",
+      "scdc00011",
+      "cawb00040",
+      "sone00874",
+      "1svmgm00047",
+      "mimk00231",
+      "sone00162",
+      "snos00430",
+      "midv00770",
+      "jur00845",
+      "sone00618",
+      "1start00418",
+      "sone00487",
+      "mida00180",
+      "ipzz00788",
+      "jur00340",
+      "cawd00989",
+      "1oftr00011",
+      "mbf00059",
+      "midv00547",
+      "juju00385",
+      "mimk00200",
+      "snos00401",
+      "snos00486",
+      "dass00431",
+      "jmty00075",
+      "jufe00585",
+      "1start00572",
+      "h_1386dinm00821",
+      "cosx00092",
+      "davk00112",
+      "gqhb00024",
+      "1urkn01003",
+      "uzu00038",
+      "bony00191",
+      "deab00007",
+      "flav00421",
+      "jur00416",
+      "ofje00582",
+      "ipzz00545"
     ]
   },
   "videos": [
+    {
+      "id": "agav00122",
+      "title": "顔で抜く！！顔面ドアップPOV 関西弁でイチャサド射精管理してくる年上彼女との同棲生活 流川莉央",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dagav00122&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/agav00122/agav00122pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=agav00122/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "流川莉央",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "OL",
+        "美少女",
+        "妄想族",
+        "局部アップ",
+        "主観",
+        "巨尻",
+        "単体作品"
+      ],
+      "review": {
+        "count": 16,
+        "average": 5
+      },
+      "date": "2024-10-19 10:00:46",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "h_1832msoc00114",
+      "title": "鶯谷激安オナクラ すのはらもね（25歳）",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1832msoc00114&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/h_1832msoc00114/h_1832msoc00114ps.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=h_1832msoc00114/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "",
+      "genres": [
+        "ハイビジョン",
+        "エステ",
+        "盗撮・のぞき",
+        "素人"
+      ],
+      "review": null,
+      "date": "2027-02-02 00:00:00",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "royd00318",
+      "title": "清楚で超内気な義妹を連日チクハラしてたら超敏感早漏体質になってイキまくり！下品な顔してイキまくる変態女子に豹変。 彩月七緒",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Droyd00318&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/royd00318/royd00318pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=royd00318/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "彩月七緒",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "中出し",
+        "巨乳",
+        "フェラ",
+        "単体作品",
+        "騎乗位",
+        "デジモ"
+      ],
+      "review": {
+        "count": 6,
+        "average": 4.67
+      },
+      "date": "2026-05-22 00:00:00",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "sone00708",
+      "title": "村上悠華を【強力媚薬】でぶっ壊したい。この肉体がイキ跳ねて大痙攣するエビ反り超媚薬漬けアクメ",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00708&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00708/sone00708pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=sone00708/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "村上悠華",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "淫乱・ハード系",
+        "3P・4P",
+        "アクメ・オーガズム",
+        "潮吹き",
+        "単体作品"
+      ],
+      "review": {
+        "count": 26,
+        "average": 4.92
+      },
+      "date": "2025-06-06 00:00:32",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "sone00874",
+      "title": "自宅エステサロンを開業したら…欲求不満な私は男性客の膨らんだイチモツに溺れていった 夢乃あいか",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00874&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00874/sone00874pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=sone00874/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "夢乃あいか",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "人妻・主婦",
+        "単体作品",
+        "エステ",
+        "不倫",
+        "巨乳",
+        "淫乱・ハード系"
+      ],
+      "review": {
+        "count": 25,
+        "average": 4.8
+      },
+      "date": "2025-06-20 00:00:40",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "sone00618",
+      "title": "超濃厚SEX契約 成績不振の生保レディは異常精力オヤジが住むボロ屋敷に出向き媚薬で絶倫にさせられケダモノ交尾 miru",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00618&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00618/sone00618pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=sone00618/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "miru",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "潮吹き",
+        "単体作品",
+        "アクメ・オーガズム",
+        "スレンダー",
+        "おもちゃ",
+        "イラマチオ"
+      ],
+      "review": {
+        "count": 23,
+        "average": 4.78
+      },
+      "date": "2025-03-07 00:00:36",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "1start00418",
+      "title": "【完全主観×乳首責め騎乗位×淫語ASMR】超変態的な馬乗り痴女お姉さんの悶絶トライアングルSPECIAL！！！ 小倉由菜",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1start00418&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/1start00418/1start00418pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=1start418/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "小倉由菜",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "単体作品",
+        "淫語",
+        "お姉さん",
+        "その他フェチ",
+        "騎乗位",
+        "痴女"
+      ],
+      "review": {
+        "count": 11,
+        "average": 4.91
+      },
+      "date": "2025-08-26 00:00:00",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "sone00487",
+      "title": "川越にこにベロキスで寝取られたい！彼女がいても仕事中でもお構いなしにチュッチュ誘惑してくるあざとい後輩に僕のチ●ポは我慢の限界！",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00487&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00487/sone00487pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=sone00487/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "川越にこ",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "ドラマ",
+        "キス・接吻",
+        "イタズラ",
+        "女子大生",
+        "単体作品",
+        "寝取り・寝取られ・NTR"
+      ],
+      "review": {
+        "count": 24,
+        "average": 3.75
+      },
+      "date": "2024-12-06 10:00:53",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "mida00180",
+      "title": "デビュー5周年記念企画！チキチキ小野六花31変化～！1ヶ月分の日替わり31コスプレ4時間31変化SPECIAL",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00180&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mida00180/mida00180pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=mida00180/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "小野六花",
+      "genres": [
+        "4時間以上作品",
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "体操着・ブルマ",
+        "単体作品",
+        "ネコミミ・獣系",
+        "中出し",
+        "コスプレ"
+      ],
+      "review": {
+        "count": 18,
+        "average": 4.78
+      },
+      "date": "2025-05-30 00:00:52",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "jur00340",
+      "title": "30歳になっても童貞の義弟に同情して一生の願いを受け挿れたら、相性抜群過ぎて何度もおかわり中出しSEXを求めてしまった私。 小島みなみ",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djur00340&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/jur00340/jur00340pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00340/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "小島みなみ",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "人妻・主婦",
+        "美乳",
+        "単体作品",
+        "童貞",
+        "中出し",
+        "熟女"
+      ],
+      "review": {
+        "count": 16,
+        "average": 4.81
+      },
+      "date": "2025-06-20 00:00:21",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "mbf00059",
+      "title": "【FANZA独占】【配信専用】MAX-Aダイヤモンドセレクション THE LEGEND3.5 小倉奈々 オグナナの単体作品には収録されていないプレミアSEX13発お届けスペシャルBEST ～お宝映像300分～",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmbf00059&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mbf00059/mbf00059pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=mbf00059/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "小倉奈々",
+      "genres": [
+        "4時間以上作品",
+        "単体作品",
+        "ハイビジョン",
+        "めがね",
+        "女優ベスト・総集編",
+        "潮吹き",
+        "巨乳",
+        "美少女"
+      ],
+      "review": {
+        "count": 16,
+        "average": 4.75
+      },
+      "date": "2026-05-01 00:00:00",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "midv00547",
+      "title": "「手でさするのは浮気にならないよ？」三連泊した宿場で彼女の妹の小悪魔手コキに擦り堕ち13発射精して寝取られたボク 石川澪",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmidv00547&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/midv00547/midv00547pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=midv00547/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "石川澪",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "単体作品",
+        "手コキ",
+        "美少女",
+        "寝取り・寝取られ・NTR",
+        "淫語",
+        "痴女"
+      ],
+      "review": {
+        "count": 88,
+        "average": 4.57
+      },
+      "date": "2023-12-01 10:00:56",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "juju00385",
+      "title": "「ちょっと一杯付き合って…」巨乳妻 晩酌ナンパ 連れ込み中出し鮑酒 27人8時間",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djuju00385&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/juju00385/juju00385pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=juju385/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "",
+      "genres": [
+        "ハイビジョン",
+        "4時間以上作品",
+        "熟女",
+        "人妻・主婦",
+        "ベスト・総集編",
+        "中出し"
+      ],
+      "review": null,
+      "date": "2025-08-01 00:00:00",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "mimk00200",
+      "title": "40，000部突破の人気作堂々実写化！日間1位週間1位月間1位3冠獲得！ 早漏克服クリニック 実写版 何度も何度も射精させてチ○ポ耐久アップさせてくれるエロカワ女医さん 桜空もも",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmimk00200&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mimk00200/mimk00200pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=mimk00200/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "桜空もも",
+      "genres": [
+        "ハイビジョン",
+        "4K",
+        "独占配信",
+        "巨乳",
+        "単体作品",
+        "手コキ",
+        "原作コラボ",
+        "スレンダー",
+        "中出し"
+      ],
+      "review": {
+        "count": 20,
+        "average": 4.6
+      },
+      "date": "2025-07-11 00:00:55",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "jmty00075",
+      "title": "タダマンFile26 ゆり33歳 都合のよいセフレに精飲と中出しまくった記録",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djmty00075&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/jmty00075/jmty00075pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jmty00075/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "",
+      "genres": [
+        "妄想族",
+        "4K",
+        "ハイビジョン",
+        "人妻・主婦",
+        "中出し",
+        "ごっくん",
+        "ハメ撮り",
+        "素人"
+      ],
+      "review": {
+        "count": 8,
+        "average": 4.63
+      },
+      "date": "2025-06-20 00:00:00",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "jufe00585",
+      "title": "オヤジのハメ撮りドキュメント ねっとり濃厚に貪り尽くす体液ドロドロ汗だく性交 静河",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djufe00585&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/jufe00585/jufe00585pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jufe00585/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "静河",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "ハメ撮り",
+        "女子大生",
+        "ローション・オイル",
+        "アクメ・オーガズム",
+        "中出し",
+        "単体作品"
+      ],
+      "review": {
+        "count": 17,
+        "average": 4.53
+      },
+      "date": "2025-05-02 00:00:40",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "davk00112",
+      "title": "超マジメ理系高偏差値校のお嬢様【信じられないドエロ豹変】おじ集団の巨マラ連続フェラ＆猛ピストンイキ潮大量噴射ドMオマ〇コ絶頂で全身ザーメン漬け7P大乱交SEX",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddavk00112&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/davk00112/davk00112pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=davk00112/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "",
+      "genres": [
+        "ハイビジョン",
+        "潮吹き",
+        "乱交",
+        "野外・露出",
+        "妄想族",
+        "制服",
+        "顔射"
+      ],
+      "review": {
+        "count": 6,
+        "average": 4.83
+      },
+      "date": "2025-12-06 00:00:29",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "jur00416",
+      "title": "ようこそ おっぱいの楽園―乳宮城へ！デカパイ美女を助けたら お礼に連れ込まれたのは人妻ハーレム天国！？巨乳ボインばいん痴女にヤられまくった僕 小花のん 姫咲はな 月野かすみ",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djur00416&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/jur00416/jur00416pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=jur00416/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "小花のん, 姫咲はな, 月野かすみ",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "熟女",
+        "人妻・主婦",
+        "痴女",
+        "巨乳",
+        "ハーレム"
+      ],
+      "review": {
+        "count": 20,
+        "average": 4.85
+      },
+      "date": "2025-07-18 00:00:24",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
+    {
+      "id": "ipzz00545",
+      "title": "桃乃木かな大乱交レ×プ 20FUCK 20発オーバー！！",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dipzz00545&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/ipzz00545/ipzz00545pl.jpg",
+      "rawVideoURL": "https://www.dmm.co.jp/litevideo/-/part/=/cid=ipzz00545/size=720_480/affi_id=imanuki-990/",
+      "videoURL": null,
+      "actress": "桃乃木かな",
+      "genres": [
+        "ハイビジョン",
+        "独占配信",
+        "単体作品",
+        "淫乱・ハード系",
+        "スレンダー",
+        "イラマチオ",
+        "乱交"
+      ],
+      "review": {
+        "count": 11,
+        "average": 4.09
+      },
+      "date": "2025-05-09 00:00:41",
+      "added": "2027-01-02T01:49:12.060Z"
+    },
     {
       "id": "1dldss00670",
       "title": "社員旅行NTR 妻が会社の水着BBQパーティーで●っぱらってハメを外しまくっていたビデオ 女神ジュン",
@@ -785,8 +1250,8 @@
         "単体作品"
       ],
       "review": {
-        "count": 7,
-        "average": 4.86
+        "count": 8,
+        "average": 4.88
       },
       "date": "2026-10-16 00:00:56",
       "added": "2027-01-01T01:47:36.757Z"
@@ -884,7 +1349,7 @@
         "単体作品"
       ],
       "review": {
-        "count": 5,
+        "count": 6,
         "average": 5
       },
       "date": "2026-09-25 00:00:49",
@@ -1243,8 +1708,8 @@
         "淫乱・ハード系"
       ],
       "review": {
-        "count": 56,
-        "average": 4.8
+        "count": 57,
+        "average": 4.81
       },
       "date": "2025-08-22 00:00:57",
       "added": "2027-01-01T01:47:36.757Z"
@@ -1297,8 +1762,8 @@
         "バック"
       ],
       "review": {
-        "count": 19,
-        "average": 4.84
+        "count": 20,
+        "average": 4.85
       },
       "date": "2025-05-09 00:00:38",
       "added": "2027-01-01T01:47:36.757Z"
@@ -1427,8 +1892,8 @@
         "パイズリ"
       ],
       "review": {
-        "count": 2,
-        "average": 4.5
+        "count": 3,
+        "average": 4.67
       },
       "date": "2026-10-02 00:00:47",
       "added": "2027-01-01T01:47:36.757Z"
@@ -1780,8 +2245,8 @@
         "巨乳"
       ],
       "review": {
-        "count": 16,
-        "average": 4.63
+        "count": 17,
+        "average": 4.65
       },
       "date": "2025-05-02 00:00:56",
       "added": "2027-01-01T01:47:36.757Z"
@@ -2916,8 +3381,8 @@
         "単体作品"
       ],
       "review": {
-        "count": 78,
-        "average": 4.51
+        "count": 79,
+        "average": 4.52
       },
       "date": "2025-02-04 10:00:46",
       "added": "2026-12-30T01:46:31.120Z"
@@ -2968,7 +3433,7 @@
         "お姉さん"
       ],
       "review": {
-        "count": 8,
+        "count": 9,
         "average": 5
       },
       "date": "2026-09-04 00:00:49",
@@ -3070,7 +3535,7 @@
         "単体作品"
       ],
       "review": {
-        "count": 8,
+        "count": 10,
         "average": 5
       },
       "date": "2026-09-04 00:00:57",
@@ -3270,8 +3735,8 @@
         "ドラマ"
       ],
       "review": {
-        "count": 22,
-        "average": 4.82
+        "count": 23,
+        "average": 4.83
       },
       "date": "2025-07-01 00:00:47",
       "added": "2026-12-30T01:46:31.120Z"
@@ -3469,7 +3934,7 @@
         "キス・接吻"
       ],
       "review": {
-        "count": 4,
+        "count": 5,
         "average": 5
       },
       "date": "2026-08-07 00:00:48",
@@ -3797,8 +4262,8 @@
         "巨乳フェチ"
       ],
       "review": {
-        "count": 47,
-        "average": 4.55
+        "count": 48,
+        "average": 4.56
       },
       "date": "2024-08-23 10:00:59",
       "added": "2026-12-30T01:46:31.120Z"
@@ -5425,8 +5890,8 @@
         "人妻・主婦"
       ],
       "review": {
-        "count": 7,
-        "average": 4.57
+        "count": 8,
+        "average": 4.5
       },
       "date": "2026-09-18 00:00:46",
       "added": "2026-12-28T00:35:07.680Z"
@@ -7495,8 +7960,8 @@
         "巨乳"
       ],
       "review": {
-        "count": 5,
-        "average": 4.6
+        "count": 6,
+        "average": 4.33
       },
       "date": "2026-09-03 00:00:34",
       "added": "2026-12-25T01:04:50.450Z"
@@ -7912,8 +8377,8 @@
         "フェラ"
       ],
       "review": {
-        "count": 8,
-        "average": 4.88
+        "count": 9,
+        "average": 4.89
       },
       "date": "2026-08-07 00:00:49",
       "added": "2026-12-25T01:04:50.451Z"
@@ -20759,8 +21224,8 @@
         "エステ"
       ],
       "review": {
-        "count": 27,
-        "average": 4.74
+        "count": 28,
+        "average": 4.71
       },
       "date": "2026-01-30 00:00:56",
       "added": "2026-12-14T09:21:38.509Z"
@@ -22115,7 +22580,7 @@
         "ドラマ"
       ],
       "review": {
-        "count": 107,
+        "count": 108,
         "average": 4.64
       },
       "date": "2024-11-29 10:00:58",
@@ -28707,8 +29172,8 @@
         "ドラマ"
       ],
       "review": {
-        "count": 35,
-        "average": 3.91
+        "count": 36,
+        "average": 3.94
       },
       "date": "2024-10-18 10:00:57",
       "added": "2026-12-06T02:03:40.941Z"
@@ -31691,8 +32156,8 @@
         "素人"
       ],
       "review": {
-        "count": 30,
-        "average": 4.4
+        "count": 41,
+        "average": 4.37
       },
       "date": "2025-04-05 00:00:36",
       "added": "2026-12-02T16:35:01.957Z"
@@ -32287,8 +32752,8 @@
         "ドキュメンタリー"
       ],
       "review": {
-        "count": 155,
-        "average": 4.1
+        "count": 160,
+        "average": 4.09
       },
       "date": "2023-09-02 10:00:55",
       "added": "2026-12-02T16:35:01.957Z"
@@ -33359,7 +33824,10 @@
         "人妻・主婦",
         "熟女"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2027-01-01 00:00:00",
       "added": "2026-12-01T09:44:11.390Z"
     },
@@ -33379,7 +33847,10 @@
         "人妻・主婦",
         "熟女"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2027-01-01 00:00:00",
       "added": "2026-12-01T09:44:11.390Z"
     },
@@ -33400,7 +33871,10 @@
         "人妻・主婦",
         "熟女"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2027-01-01 00:00:00",
       "added": "2026-12-01T09:44:11.390Z"
     },
@@ -33617,7 +34091,7 @@
         "カーセックス"
       ],
       "review": {
-        "count": 2,
+        "count": 3,
         "average": 5
       },
       "date": "2026-12-31 00:00:00",
@@ -33705,7 +34179,10 @@
         "巨乳",
         "痴女"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2026-12-31 00:00:00",
       "added": "2026-12-01T09:44:11.390Z"
     },
@@ -33946,7 +34423,10 @@
         "巨乳",
         "キャバ嬢・風俗嬢"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2026-12-31 00:00:00",
       "added": "2026-12-01T09:44:11.390Z"
     },
@@ -34278,8 +34758,8 @@
         "妄想族"
       ],
       "review": {
-        "count": 1,
-        "average": 4
+        "count": 2,
+        "average": 4.5
       },
       "date": "2026-12-31 00:00:00",
       "added": "2026-12-01T09:44:11.390Z"
@@ -34609,7 +35089,10 @@
         "その他フェチ",
         "エマニエル"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2026-12-31 00:00:00",
       "added": "2026-12-01T09:44:11.391Z"
     },
@@ -37137,7 +37620,7 @@
         "ギャル"
       ],
       "review": {
-        "count": 16,
+        "count": 17,
         "average": 5
       },
       "date": "2025-01-24 10:00:12",
@@ -37731,7 +38214,10 @@
         "アナル",
         "熟女"
       ],
-      "review": null,
+      "review": {
+        "count": 1,
+        "average": 5
+      },
       "date": "2026-12-25 00:00:00",
       "added": "2026-11-27T03:29:29.782Z"
     },
@@ -37801,8 +38287,8 @@
         "パイズリ"
       ],
       "review": {
-        "count": 2,
-        "average": 3.5
+        "count": 3,
+        "average": 4
       },
       "date": "2026-12-25 00:00:00",
       "added": "2026-11-27T03:29:29.782Z"
@@ -38041,7 +38527,7 @@
         "単体作品"
       ],
       "review": {
-        "count": 1,
+        "count": 2,
         "average": 5
       },
       "date": "2026-12-25 00:00:00",
@@ -38607,8 +39093,8 @@
         "単体作品"
       ],
       "review": {
-        "count": 45,
-        "average": 4.4
+        "count": 46,
+        "average": 4.39
       },
       "date": "2025-06-07 00:00:59",
       "added": "2026-11-27T03:29:29.782Z"
@@ -41863,7 +42349,7 @@
         "素人"
       ],
       "review": {
-        "count": 4,
+        "count": 5,
         "average": 5
       },
       "date": "2026-08-20 00:00:44",
@@ -45971,8 +46457,8 @@
         "寝取り・寝取られ・NTR"
       ],
       "review": {
-        "count": 80,
-        "average": 4.46
+        "count": 81,
+        "average": 4.47
       },
       "date": "2025-03-21 00:00:51",
       "added": "2026-11-21T01:58:13.112Z"
@@ -49157,8 +49643,8 @@
         "人妻・主婦"
       ],
       "review": {
-        "count": 7,
-        "average": 4.14
+        "count": 8,
+        "average": 4.25
       },
       "date": "2026-07-28 00:00:58",
       "added": "2026-11-18T02:44:04.535Z"
@@ -53748,8 +54234,8 @@
         "単体作品"
       ],
       "review": {
-        "count": 120,
-        "average": 4.44
+        "count": 121,
+        "average": 4.43
       },
       "date": "2019-12-13 10:00:53",
       "added": "2026-11-14T01:17:47.802Z"
@@ -55623,8 +56109,8 @@
         "フェラ"
       ],
       "review": {
-        "count": 6,
-        "average": 4.67
+        "count": 7,
+        "average": 4.71
       },
       "date": "2026-11-13 00:00:58",
       "added": "2026-11-12T02:07:12.663Z"
@@ -61390,7 +61876,7 @@
         "淫乱・ハード系"
       ],
       "review": {
-        "count": 43,
+        "count": 44,
         "average": 4.86
       },
       "date": "2025-05-02 00:00:51",
@@ -62164,7 +62650,7 @@
         "競泳・スクール水着"
       ],
       "review": {
-        "count": 1,
+        "count": 2,
         "average": 5
       },
       "date": "2026-11-06 00:00:54",
@@ -62188,7 +62674,7 @@
         "潮吹き"
       ],
       "review": {
-        "count": 14,
+        "count": 16,
         "average": 5
       },
       "date": "2025-10-31 00:00:07",
@@ -66878,7 +67364,7 @@
         "巨乳"
       ],
       "review": {
-        "count": 2,
+        "count": 3,
         "average": 5
       },
       "date": "2026-11-01 00:00:41",
@@ -66904,8 +67390,8 @@
         "中出し"
       ],
       "review": {
-        "count": 20,
-        "average": 4.15
+        "count": 22,
+        "average": 4.23
       },
       "date": "2019-10-03 10:00:23",
       "added": "2026-11-05T18:57:22.081Z"
@@ -77037,8 +77523,8 @@
       "date": "2025-09-05 00:00:59",
       "added": "2026-11-04T01:02:27.228Z",
       "review": {
-        "count": 164,
-        "average": 4.68
+        "count": 165,
+        "average": 4.67
       }
     },
     {
@@ -89845,7 +90331,7 @@
       ],
       "date": "2025-03-28 00:00:26",
       "review": {
-        "count": 20,
+        "count": 21,
         "average": 5
       }
     },
@@ -90155,7 +90641,7 @@
       ],
       "date": "2025-10-31 00:00:34",
       "review": {
-        "count": 20,
+        "count": 21,
         "average": 5
       }
     },
@@ -91789,7 +92275,7 @@
       ],
       "date": "2025-03-07 00:00:32",
       "review": {
-        "count": 206,
+        "count": 207,
         "average": 4.23
       }
     },
@@ -96322,8 +96808,8 @@
       ],
       "date": "2026-01-09 00:00:59",
       "review": {
-        "count": 74,
-        "average": 4.41
+        "count": 75,
+        "average": 4.39
       }
     },
     {
@@ -96559,7 +97045,7 @@
       ],
       "date": "2024-10-08 10:00:49",
       "review": {
-        "count": 68,
+        "count": 69,
         "average": 4.57
       }
     },
@@ -96710,7 +97196,7 @@
       ],
       "date": "2025-11-01 00:00:00",
       "review": {
-        "count": 7,
+        "count": 9,
         "average": 5
       }
     },
@@ -97339,7 +97825,7 @@
       ],
       "date": "2025-03-22 00:00:59",
       "review": {
-        "count": 77,
+        "count": 79,
         "average": 4.42
       }
     },
@@ -98160,72 +98646,6 @@
       "listPrice": 500
     },
     {
-      "id": "ebwh00365",
-      "title": "おっとり優しい兄嫁さんに「母乳飲ませて」とお願いしてみたら…。 柏木ふみか",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Debwh00365&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/ebwh00365/ebwh00365pl.jpg",
-      "actress": "柏木ふみか",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 1090,
-      "listPrice": 2180
-    },
-    {
-      "id": "snos00489",
-      "title": "新人NO.1 STYLE 4か国のカワイイから、生まれた顔面。世界が恋するクォーター美女 桐谷エマ DEBUT",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00489&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/snos00489/snos00489pl.jpg",
-      "actress": "桐谷エマ",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 1240,
-      "listPrice": 2480
-    },
-    {
-      "id": "huntc00592",
-      "title": "時間停止スプラッシュエステ！悪徳施術師の‘停止装置’でカラダの時を止められエビ反りロック！止まった世界で快感だけは止まらず決壊潮吹きエンドレス！",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dhuntc00592&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/huntc00592/huntc00592pl.jpg",
-      "actress": "",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 1090,
-      "listPrice": 2180
-    },
-    {
-      "id": "sone00614",
-      "title": "新人NO.1 STYLE 最強ヒロイン瀬戸環奈AVデビュー",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00614&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00614/sone00614pl.jpg",
-      "actress": "瀬戸環奈",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 150,
-      "listPrice": 300
-    },
-    {
-      "id": "snos00149",
-      "title": "新時代グラドル絶頂解禁 震えが止まらない初絶頂でイクッ！未体験3本番 博多彩葉",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00149&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/snos00149/snos00149pl.jpg",
-      "actress": "博多彩葉",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 250,
-      "listPrice": 500
-    },
-    {
-      "id": "dss00247",
-      "title": "素人ナンパGET！！No.247 ディープスポットのほろ酔い女子にナマ汁ラブ注入！ BLACK MANIA編",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddss00247&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/dss00247/dss00247pl.jpg",
-      "actress": "",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 250,
-      "listPrice": 500
-    },
-    {
       "id": "soavbe00002",
       "title": "人妻の浮気心 ベストコレクション6",
       "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsoavbe00002&af_id=imanuki-990&ch=api",
@@ -98248,37 +98668,26 @@
       "listPrice": 500
     },
     {
-      "id": "idpc00001",
-      "title": "First Impression 196 美女も、野獣。 Hなお姉さんは、お好きですか？大原伶菜 AV DEBUT.",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Didpc00001&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/idpc00001/idpc00001pl.jpg",
-      "actress": "大原伶菜",
+      "id": "sone00614",
+      "title": "新人NO.1 STYLE 最強ヒロイン瀬戸環奈AVデビュー",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00614&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00614/sone00614pl.jpg",
+      "actress": "瀬戸環奈",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
-      "price": 1240,
-      "listPrice": 2480
+      "price": 150,
+      "listPrice": 300
     },
     {
-      "id": "nsfs00509",
-      "title": "投稿実話 妻がまわされた ～屈辱で真っ赤に濡れた白き肉体～ 水戸かな（前編）ながえSTYLE×マドンナ特別コラボ作品",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dnsfs00509&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/nsfs00509/nsfs00509pl.jpg",
-      "actress": "水戸かな",
+      "id": "ebwh00365",
+      "title": "おっとり優しい兄嫁さんに「母乳飲ませて」とお願いしてみたら…。 柏木ふみか",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Debwh00365&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/ebwh00365/ebwh00365pl.jpg",
+      "actress": "柏木ふみか",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
-      "price": 250,
-      "listPrice": 500
-    },
-    {
-      "id": "gqhb00024",
-      "title": "【超放尿1266分】美少女・美熟女がカメラの前で見せつけるおしっこ935連発 総尿量241，045mlの大放出！",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dgqhb00024&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/gqhb00024/gqhb00024pl.jpg",
-      "actress": "美園和花, 弥生みづき, 木下ひまり（花沢ひまり）, 波多野結衣, 天馬ゆい, 東條なつ, 新村あかり, 椿りか, 月野かすみ, 宮城りえ, 冬愛ことね, 胡桃さくら, 美谷朱音（美谷朱里）, 末広純, 森沢かな（飯岡かなこ）, 皆月ひかる, 大槻ひびき, 北野未奈, 倉本すみれ, 乙アリス, 柏木こなつ, 八乃つばさ, 佐伯由美香, 通野未帆, 藍芽みずき, 彩奈リナ（七原あかり）, 春原未来, 浜崎真緒, 鈴木さとみ, 加藤ツバキ（夏樹カオル）, 加藤あやの, 南梨央奈, 川上ゆう（森野雫）, 推川ゆうり, 春菜はな, 水原みその, 前乃菜々, 大浦真奈美, みひな （あずみひな、永井みひな）, 小早川怜子, 本田瞳, 鈴木真夕, 葵百合香, 倉木しおり",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 400,
-      "listPrice": 800
+      "price": 1090,
+      "listPrice": 2180
     },
     {
       "id": "1sgki00106",
@@ -98292,22 +98701,22 @@
       "listPrice": 500
     },
     {
-      "id": "mfyd00215",
-      "title": "めっちゃ上から目線のイイオンナに見下されながらオナニーしたい！！ 十和ひかるのサディズムボイスで超没入オナサポSpecial 完全主観×バイノーラルASMR×パーフェクトJOI 十和ひかる",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmfyd00215&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/mfyd00215/mfyd00215pl.jpg",
-      "actress": "十和ひかる",
+      "id": "mizd00405",
+      "title": "担任教師の僕たちは生徒の誘惑に負けて放課後ラブホで何度も、何度も、何度も、セックスしてしまった…BEST 8時間",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmizd00405&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mizd00405/mizd00405pl.jpg",
+      "actress": "石川澪, 七沢みあ, 宮下玲奈, 小野六花, 八木奈々, 新ありな",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
-      "price": 1090,
-      "listPrice": 2180
+      "price": 150,
+      "listPrice": 300
     },
     {
-      "id": "scdc00011",
-      "title": "【アナル＆マ●コ2穴同時挿入→アへ顔美貌崩壊】初撮り清純レイヤーが超素直なので…尻穴フルコース開発試してみたら規格外の超絶ドMだった件【人生初6P乱交】",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dscdc00011&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/scdc00011/scdc00011pl.jpg",
-      "actress": "",
+      "id": "snos00489",
+      "title": "新人NO.1 STYLE 4か国のカワイイから、生まれた顔面。世界が恋するクォーター美女 桐谷エマ DEBUT",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00489&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/snos00489/snos00489pl.jpg",
+      "actress": "桐谷エマ",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
       "price": 1240,
@@ -98325,10 +98734,87 @@
       "listPrice": 500
     },
     {
-      "id": "nekk00009",
-      "title": "【女性用風俗】【実録盗撮】ガチイキ性感マッサージ！性に悩める美少女を裏オプションでイキ狂わせるッ！女風初体験4名245分",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dnekk00009&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/nekk00009/nekk00009pl.jpg",
+      "id": "snos00149",
+      "title": "新時代グラドル絶頂解禁 震えが止まらない初絶頂でイクッ！未体験3本番 博多彩葉",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00149&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/snos00149/snos00149pl.jpg",
+      "actress": "博多彩葉",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 250,
+      "listPrice": 500
+    },
+    {
+      "id": "sone00846",
+      "title": "絶頂の向こう側へ 最強ヒロインに巨根ピストンを 瀬戸環奈",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00846&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sone00846/sone00846pl.jpg",
+      "actress": "瀬戸環奈",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 250,
+      "listPrice": 500
+    },
+    {
+      "id": "savr01252",
+      "title": "【VR】【KMPVR10周年記念作品-第3弾-】余生わずかな僕を助ける為にドクター不在の病院で欲求不満なナース5人に全力看護で抜かれまくるハーレム入院性活",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsavr01252&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/savr01252/savr01252pl.jpg",
+      "actress": "幸村泉希, 北岡果林, 那賀崎ゆきね, 宮西ひかる, 倉木しおり",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 560,
+      "listPrice": 1120
+    },
+    {
+      "id": "h_1721fkaw00004",
+      "title": "無許可でドピュ！フェラうま素人娘にいきなり口内射精！4 18名",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1721fkaw00004&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/h_1721fkaw00004/h_1721fkaw00004pl.jpg",
+      "actress": "",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 150,
+      "listPrice": 300
+    },
+    {
+      "id": "mizd00464",
+      "title": "新ありな2ndBEST12hours シン・ありなの快進撃、720分",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmizd00464&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mizd00464/mizd00464pl.jpg",
+      "actress": "新ありな",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 150,
+      "listPrice": 300
+    },
+    {
+      "id": "huntc00592",
+      "title": "時間停止スプラッシュエステ！悪徳施術師の‘停止装置’でカラダの時を止められエビ反りロック！止まった世界で快感だけは止まらず決壊潮吹きエンドレス！",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dhuntc00592&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/huntc00592/huntc00592pl.jpg",
+      "actress": "",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 1090,
+      "listPrice": 2180
+    },
+    {
+      "id": "hoiz00178",
+      "title": "ホイホイtower（6） 素人ホイホイtower・個人撮影・セフレ・自宅・ 素人・美少女・お姉さん・ハメ撮り・巨乳・美乳・巨尻・顔射・潮吹き・ 電マ・変態・露出狂・色白・スレンダー・M女・ドキュメンタリー",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dhoiz00178&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/hoiz00178/hoiz00178pl.jpg",
+      "actress": "",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 150,
+      "listPrice": 300
+    },
+    {
+      "id": "h_021nps00472",
+      "title": "ガチナンパ！ 結婚式帰りの女性がお口だけでコンドーム装着に挑戦！妊娠願望が強くなって最後はゴムを外して何度も中出し懇願！",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_021nps00472&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/h_021nps00472/h_021nps00472pl.jpg",
       "actress": "",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
@@ -98336,15 +98822,37 @@
       "listPrice": 500
     },
     {
-      "id": "cosx00092",
-      "title": "こすパコハメハメ生ぱんッ！ぱんッ！ コスプレハメ撮り53キャラゴム無しSEX 1600分！！",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dcosx00092&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/cosx00092/cosx00092pl.jpg",
+      "id": "idpc00001",
+      "title": "First Impression 196 美女も、野獣。 Hなお姉さんは、お好きですか？大原伶菜 AV DEBUT.",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Didpc00001&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/idpc00001/idpc00001pl.jpg",
+      "actress": "大原伶菜",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 1240,
+      "listPrice": 2480
+    },
+    {
+      "id": "royd00318",
+      "title": "清楚で超内気な義妹を連日チクハラしてたら超敏感早漏体質になってイキまくり！下品な顔してイキまくる変態女子に豹変。 彩月七緒",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Droyd00318&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/royd00318/royd00318pl.jpg",
+      "actress": "彩月七緒",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 250,
+      "listPrice": 500
+    },
+    {
+      "id": "dss00247",
+      "title": "素人ナンパGET！！No.247 ディープスポットのほろ酔い女子にナマ汁ラブ注入！ BLACK MANIA編",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddss00247&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/dss00247/dss00247pl.jpg",
       "actress": "",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
-      "price": 340,
-      "listPrice": 680
+      "price": 250,
+      "listPrice": 500
     },
     {
       "id": "pppe00449",
@@ -98358,15 +98866,15 @@
       "listPrice": 2180
     },
     {
-      "id": "snos00430",
-      "title": "素人感謝祭！木村愛心ガチファン10名とおっぱい祭り【パイズリゲーム！乱交パーティー！お宅デリバリーSEX！】モリモリ贅沢2DAYS",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00430&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/snos00430/snos00430pl.jpg",
-      "actress": "木村愛心",
+      "id": "sqte00677",
+      "title": "この子ヤバイ！！射精せずにはいられない関西ロリ巨乳！糸井瑠花",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsqte00677&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/sqte00677/sqte00677pl.jpg",
+      "actress": "糸井瑠花",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
-      "price": 1090,
-      "listPrice": 2180
+      "price": 290,
+      "listPrice": 580
     },
     {
       "id": "blor00289",
@@ -98380,11 +98888,33 @@
       "listPrice": 500
     },
     {
-      "id": "hikr00256",
-      "title": "ミニマム合法ロリがコスプレ撮影会で身長差40cm超えの男たちとガリバー3P！！ココ（25）",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dhikr00256&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/hikr00256/hikr00256pl.jpg",
-      "actress": "",
+      "id": "ebwh00332",
+      "title": "従来の「着衣巨乳」では届かなかった、圧倒的なピタピタ感 史上最薄、0.01mm。 「極薄」ナマ着衣セックス 柏木ふみか",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Debwh00332&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/ebwh00332/ebwh00332pl.jpg",
+      "actress": "柏木ふみか",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 250,
+      "listPrice": 500
+    },
+    {
+      "id": "1start00616",
+      "title": "本気の接吻。がむしゃらに粘膜が絡み合って性欲が尽きるまで求め合う 紗倉まな",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1start00616&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/1start00616/1start00616pl.jpg",
+      "actress": "紗倉まな",
+      "campaign": "50％OFFキャンペーン",
+      "dateEnd": "2027-01-04 09:59:59",
+      "price": 250,
+      "listPrice": 500
+    },
+    {
+      "id": "mizd00450",
+      "title": "八木奈々に沼る10時間。30本番BESTVol.4",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmizd00450&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mizd00450/mizd00450pl.jpg",
+      "actress": "八木奈々",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
       "price": 150,
@@ -98402,17 +98932,6 @@
       "listPrice": 300
     },
     {
-      "id": "hmn00904",
-      "title": "私の巨乳に目をつけられてー旦那が不在の日中、義父と町内会のオヤジたちにストリップと中出し輪●され続けています 彩月七緒",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dhmn00904&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/hmn00904/hmn00904pl.jpg",
-      "actress": "彩月七緒",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 1090,
-      "listPrice": 2180
-    },
-    {
       "id": "pred00812",
       "title": "綺麗なお姉さんがチ○ポバカになるまでヌイてくれる種搾りメンズエステ 三好佑香",
       "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dpred00812&af_id=imanuki-990&ch=api",
@@ -98424,59 +98943,26 @@
       "listPrice": 500
     },
     {
-      "id": "jur00845",
-      "title": "「またヌキたくなったらおいで」 叔母・凛々子さんと真夏の密室で 涎、汗、淫汁が垂れ堕ちる秘密の密着騎乗位搾精エステ 木下凛々子",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Djur00845&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/jur00845/jur00845pl.jpg",
-      "actress": "木下凛々子",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 1090,
-      "listPrice": 2180
-    },
-    {
-      "id": "h_1721fkaw00004",
-      "title": "無許可でドピュ！フェラうま素人娘にいきなり口内射精！4 18名",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1721fkaw00004&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/h_1721fkaw00004/h_1721fkaw00004pl.jpg",
-      "actress": "",
+      "id": "mida00139",
+      "title": "変態店長に深夜シフトでノーブラ巨乳ノーパン接客させられています 全裸羞恥調教アルバイト 百田光稀",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dmida00139&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/mida00139/mida00139pl.jpg",
+      "actress": "百田光稀（百田光希）",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
       "price": 150,
       "listPrice": 300
     },
     {
-      "id": "savr01252",
-      "title": "【VR】【KMPVR10周年記念作品-第3弾-】余生わずかな僕を助ける為にドクター不在の病院で欲求不満なナース5人に全力看護で抜かれまくるハーレム入院性活",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsavr01252&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/savr01252/savr01252pl.jpg",
-      "actress": "幸村泉希, 北岡果林, 那賀崎ゆきね, 宮西ひかる, 倉木しおり",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 560,
-      "listPrice": 1120
-    },
-    {
-      "id": "bony00191",
-      "title": "抜かずに連射で膣内シェイク！！ まんキャパオーバー無制限中出し 波多野結衣",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dbony00191&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/bony00191/bony00191pl.jpg",
-      "actress": "波多野結衣",
-      "campaign": "50％OFFキャンペーン",
-      "dateEnd": "2027-01-04 09:59:59",
-      "price": 250,
-      "listPrice": 500
-    },
-    {
-      "id": "1svmgm00047",
-      "title": "マジックミラー号ハードボイルド 現役看護師がお口のみで包茎皮むき治療に挑戦！皮に包まれた勃起チ〇ポがねっとり舌技でズル剥け！産まれて初めて出てきた亀頭の先から無許可射精がドピュドピュ止まらない！！",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1svmgm00047&af_id=imanuki-990&ch=api",
-      "thumbnail": "https://pics.dmm.co.jp/digital/video/1svmgm00047/1svmgm00047pl.jpg",
+      "id": "1nhdtc00125",
+      "title": "嫁が近くにいる状況で乳首まで1cm！美人セラピストに乳首シックスナインを仕掛けられたら舐めずにいられますか？",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1nhdtc00125&af_id=imanuki-990&ch=api",
+      "thumbnail": "https://pics.dmm.co.jp/digital/video/1nhdtc00125/1nhdtc00125pl.jpg",
       "actress": "",
       "campaign": "50％OFFキャンペーン",
       "dateEnd": "2027-01-04 09:59:59",
-      "price": 250,
-      "listPrice": 500
+      "price": 150,
+      "listPrice": 300
     }
   ]
 }
